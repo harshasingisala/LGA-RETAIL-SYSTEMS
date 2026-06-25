@@ -1,0 +1,65 @@
+# ─── Environment Variables (NEVER commit) ──────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ─── Dependencies ───────────────────────────────────────────────────────────────
+node_modules
+
+# ─── Build Output ───────────────────────────────────────────────────────────────
+dist
+dist-ssr
+
+# ─── Logs ───────────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ─── Sensitive Data Files (user data, passwords, auth logs) ─────────────────────
+data/*.json
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# ─── Server JSON Data (login logs, user credentials) ────────────────────────────
+server/*.json
+server/login_logs.json
+
+# ─── Large Binaries & Deploy Archives ───────────────────────────────────────────
+deploy.tar.gz
+cloudflared.deb
+*.tar.gz
+*.zip
+
+# ─── Uploaded Files ─────────────────────────────────────────────────────────────
+public/uploads/
+public/data/
+data/*.pdf
+
+# ─── Virtual Environments ───────────────────────────────────────────────────────
+venv/
+.venv/
+
+# ─── Temp / Cache ───────────────────────────────────────────────────────────────
+proxy_response.html
+*.local
+
+# ─── Editor Directories ─────────────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── Platform / Deploy ──────────────────────────────────────────────────────────
+.vercel
+.localnode/
+
