@@ -1,0 +1,847 @@
+{
+  "users": [
+    {
+      "id": "u_arjun",
+      "email": "arjun@nexus.dev",
+      "name": "Arjun Varma",
+      "level": 7,
+      "xp": 2650,
+      "streak": 13
+    },
+    {
+      "id": "u_1783324751840",
+      "email": "student@campus.test",
+      "name": "student",
+      "level": 1,
+      "xp": 0,
+      "streak": 1
+    },
+    {
+      "id": "u_1783325956594",
+      "email": "user_a_1783325956520@nexus.dev",
+      "name": "user_a_1783325956520",
+      "level": 2,
+      "xp": 400,
+      "streak": 3
+    },
+    {
+      "id": "u_1783325956610",
+      "email": "user_b_1783325956520@nexus.dev",
+      "name": "user_b_1783325956520",
+      "level": 1,
+      "xp": 0,
+      "streak": 1
+    },
+    {
+      "id": "u_1783326374909",
+      "email": "harsha@gmail.com",
+      "name": "harsha",
+      "level": 1,
+      "xp": 80,
+      "streak": 2
+    }
+  ],
+  "goals": [
+    {
+      "userId": "u_arjun",
+      "id": "g_drone",
+      "title": "Build a Drone",
+      "raw": "I want to build a drone",
+      "createdAt": "2026-06-20T09:00:00Z"
+    },
+    {
+      "userId": "u_1783324751840",
+      "id": "g_1783325669496",
+      "title": "learn print hello world",
+      "raw": "learn print hello world",
+      "createdAt": "2026-07-06T08:14:29.496Z"
+    },
+    {
+      "userId": "u_1783325956594",
+      "id": "g_1783325956629",
+      "title": "Build a custom copter drone from scratch with stab...",
+      "raw": "Build a custom copter drone from scratch with stabilization",
+      "createdAt": "2026-07-06T08:19:16.629Z"
+    },
+    {
+      "userId": "u_1783326374909",
+      "id": "g_1783326408964",
+      "title": "compelte my dsa",
+      "raw": "compelte my dsa",
+      "createdAt": "2026-07-06T08:26:48.964Z"
+    }
+  ],
+  "graphs": [
+    {
+      "userId": "u_arjun",
+      "goalId": "g_drone",
+      "nodes": [
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "sub": "Vectors, Calculus, Linear Algebra",
+          "state": "STRONG",
+          "x": -0.55,
+          "y": -0.45
+        },
+        {
+          "id": "physics",
+          "label": "Physics",
+          "sub": "Forces, Motion, Aerodynamics",
+          "state": "STRONG",
+          "x": 0.15,
+          "y": -0.55
+        },
+        {
+          "id": "electronics",
+          "label": "Electronics",
+          "sub": "Motors, ESC, Batteries",
+          "state": "IN_PROGRESS",
+          "x": 0.65,
+          "y": -0.25
+        },
+        {
+          "id": "programming",
+          "label": "Programming",
+          "sub": "Control Logic, Algorithms",
+          "state": "IN_PROGRESS",
+          "x": -0.75,
+          "y": 0.05
+        },
+        {
+          "id": "ai_vision",
+          "label": "AI & Vision",
+          "sub": "Computer Vision, Object Detection",
+          "state": "UNEXPLORED",
+          "x": -0.45,
+          "y": 0.55
+        },
+        {
+          "id": "control_systems",
+          "label": "Control Systems",
+          "sub": "PID, Stability, Feedback",
+          "state": "IN_PROGRESS",
+          "x": 0.05,
+          "y": 0.6
+        },
+        {
+          "id": "embedded",
+          "label": "Embedded Systems",
+          "sub": "Microcontrollers, Sensors, RTOS",
+          "state": "IN_PROGRESS",
+          "x": 0.6,
+          "y": 0.4
+        },
+        {
+          "id": "sensor_fusion",
+          "label": "Sensor Fusion",
+          "sub": "Kalman Filter",
+          "state": "STRONG",
+          "x": 0.8,
+          "y": 0.1
+        }
+      ],
+      "edges": [
+        [
+          "mathematics",
+          "physics"
+        ],
+        [
+          "mathematics",
+          "programming"
+        ],
+        [
+          "physics",
+          "electronics"
+        ],
+        [
+          "physics",
+          "control_systems"
+        ],
+        [
+          "electronics",
+          "embedded"
+        ],
+        [
+          "electronics",
+          "sensor_fusion"
+        ],
+        [
+          "programming",
+          "ai_vision"
+        ],
+        [
+          "programming",
+          "control_systems"
+        ],
+        [
+          "control_systems",
+          "embedded"
+        ],
+        [
+          "embedded",
+          "sensor_fusion"
+        ],
+        [
+          "ai_vision",
+          "control_systems"
+        ]
+      ]
+    },
+    {
+      "userId": "u_1783324751840",
+      "goalId": "g_1783325669496",
+      "nodes": [
+        {
+          "id": "fundamentals",
+          "label": "Fundamentals",
+          "sub": "Core syntax, variables, primitives",
+          "state": "STRONG",
+          "x": -0.6,
+          "y": -0.4
+        },
+        {
+          "id": "datastructures",
+          "label": "Data Structures",
+          "sub": "Lists, Trees, Hash Maps",
+          "state": "IN_PROGRESS",
+          "x": -0.2,
+          "y": -0.5
+        },
+        {
+          "id": "algorithms",
+          "label": "Algorithms",
+          "sub": "Search, Sort, Complexity Analysis",
+          "state": "GAP",
+          "x": 0.3,
+          "y": -0.3
+        },
+        {
+          "id": "systemdesign",
+          "label": "System Design",
+          "sub": "Scaling, APIs, Database indexing",
+          "state": "UNEXPLORED",
+          "x": 0.6,
+          "y": 0.1
+        },
+        {
+          "id": "advanced",
+          "label": "Specialization",
+          "sub": "Niche focus, optimization, security",
+          "state": "LOCKED",
+          "x": 0.2,
+          "y": 0.5
+        }
+      ],
+      "edges": [
+        [
+          "fundamentals",
+          "datastructures"
+        ],
+        [
+          "datastructures",
+          "algorithms"
+        ],
+        [
+          "algorithms",
+          "systemdesign"
+        ],
+        [
+          "systemdesign",
+          "advanced"
+        ]
+      ]
+    },
+    {
+      "userId": "u_1783325956594",
+      "goalId": "g_1783325956629",
+      "nodes": [
+        {
+          "id": "mathematics",
+          "label": "Mathematics",
+          "sub": "Vectors, Calculus, Linear Algebra",
+          "state": "STRONG",
+          "x": -0.55,
+          "y": -0.45
+        },
+        {
+          "id": "physics",
+          "label": "Physics",
+          "sub": "Forces, Motion, Aerodynamics",
+          "state": "STRONG",
+          "x": 0.15,
+          "y": -0.55
+        },
+        {
+          "id": "electronics",
+          "label": "Electronics",
+          "sub": "Motors, ESC, Batteries",
+          "state": "STRONG",
+          "x": 0.65,
+          "y": -0.25
+        },
+        {
+          "id": "programming",
+          "label": "Programming",
+          "sub": "Control Logic, Algorithms",
+          "state": "IN_PROGRESS",
+          "x": -0.75,
+          "y": 0.05
+        },
+        {
+          "id": "ai_vision",
+          "label": "AI & Vision",
+          "sub": "Computer Vision, Object Detection",
+          "state": "UNEXPLORED",
+          "x": -0.45,
+          "y": 0.55
+        },
+        {
+          "id": "control_systems",
+          "label": "Control Systems",
+          "sub": "PID, Stability, Feedback",
+          "state": "IN_PROGRESS",
+          "x": 0.05,
+          "y": 0.6
+        },
+        {
+          "id": "embedded",
+          "label": "Embedded Systems",
+          "sub": "Microcontrollers, Sensors, RTOS",
+          "state": "IN_PROGRESS",
+          "x": 0.6,
+          "y": 0.4
+        },
+        {
+          "id": "sensor_fusion",
+          "label": "Sensor Fusion",
+          "sub": "Kalman Filter",
+          "state": "STRONG",
+          "x": 0.8,
+          "y": 0.1
+        }
+      ],
+      "edges": [
+        [
+          "mathematics",
+          "physics"
+        ],
+        [
+          "mathematics",
+          "programming"
+        ],
+        [
+          "physics",
+          "electronics"
+        ],
+        [
+          "physics",
+          "control_systems"
+        ],
+        [
+          "electronics",
+          "embedded"
+        ],
+        [
+          "electronics",
+          "sensor_fusion"
+        ],
+        [
+          "programming",
+          "ai_vision"
+        ],
+        [
+          "programming",
+          "control_systems"
+        ],
+        [
+          "control_systems",
+          "embedded"
+        ],
+        [
+          "embedded",
+          "sensor_fusion"
+        ],
+        [
+          "ai_vision",
+          "control_systems"
+        ]
+      ]
+    },
+    {
+      "userId": "u_1783326374909",
+      "goalId": "g_1783326408964",
+      "nodes": [
+        {
+          "id": "fundamentals",
+          "label": "Fundamentals",
+          "sub": "Core syntax, variables, primitives",
+          "state": "STRONG",
+          "x": -0.6,
+          "y": -0.4
+        },
+        {
+          "id": "datastructures",
+          "label": "Data Structures",
+          "sub": "Lists, Trees, Hash Maps",
+          "state": "GAP",
+          "x": -0.2,
+          "y": -0.5
+        },
+        {
+          "id": "algorithms",
+          "label": "Algorithms",
+          "sub": "Search, Sort, Complexity Analysis",
+          "state": "GAP",
+          "x": 0.3,
+          "y": -0.3
+        },
+        {
+          "id": "systemdesign",
+          "label": "System Design",
+          "sub": "Scaling, APIs, Database indexing",
+          "state": "UNEXPLORED",
+          "x": 0.6,
+          "y": 0.1
+        },
+        {
+          "id": "advanced",
+          "label": "Specialization",
+          "sub": "Niche focus, optimization, security",
+          "state": "LOCKED",
+          "x": 0.2,
+          "y": 0.5
+        }
+      ],
+      "edges": [
+        [
+          "fundamentals",
+          "datastructures"
+        ],
+        [
+          "datastructures",
+          "algorithms"
+        ],
+        [
+          "algorithms",
+          "systemdesign"
+        ],
+        [
+          "systemdesign",
+          "advanced"
+        ]
+      ]
+    }
+  ],
+  "profiles": [],
+  "missions": [
+    {
+      "userId": "u_arjun",
+      "id": "m_kalman",
+      "title": "Master Your AI & Vision Gap",
+      "type": "CONCEPT",
+      "focus": "AI & Vision",
+      "recommendedMinutes": 20,
+      "gapNode": "ai_vision",
+      "objective": "Build real-time computer vision pipelines for tracking and collision avoidance.",
+      "why": "Visual inputs allow navigation in GPS-denied environments but introduce severe processing latency.",
+      "explanation": "Using OpenCV, you convert frames to HSV color space, apply color thresholds to locate trackers, and find contours. Offloading processing or downscaling frames is required to sustain 30FPS on edge micro-processors.",
+      "example": "import cv2\n\ndef get_target_center(frame):\n    hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)\n    mask = cv2.inRange(hsv, (35, 50, 50), (85, 255, 255))\n    contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)\n    if contours:\n        c = max(contours, key=cv2.contourArea)\n        M = cv2.moments(c)\n        if M[\"m00\"] != 0:\n            return int(M[\"m10\"] / M[\"m00\"]), int(M[\"m01\"] / M[\"m00\"])\n    return None",
+      "task": "Explain why color-based thresholding is highly sensitive to outdoor ambient lighting changes, and suggest an alternative feature extraction approach (such as optical flow or edge templates).",
+      "resources": [
+        {
+          "url": "https://docs.opencv.org/",
+          "title": "OpenCV Documentation"
+        }
+      ]
+    },
+    {
+      "userId": "u_1783324751840",
+      "id": "m_datastructures",
+      "title": "Master Your Data Structures Gap",
+      "focus": "Data Structures",
+      "recommendedMinutes": 20,
+      "gapNode": "datastructures"
+    },
+    {
+      "userId": "u_1783325956594",
+      "id": "m_electronics",
+      "title": "Master Your AI & Vision Gap",
+      "focus": "AI & Vision",
+      "recommendedMinutes": 20,
+      "gapNode": "ai_vision",
+      "type": "CONCEPT",
+      "objective": "Build real-time computer vision pipelines for tracking and collision avoidance.",
+      "why": "Visual inputs allow navigation in GPS-denied environments but introduce severe processing latency.",
+      "explanation": "Using OpenCV, you convert frames to HSV color space, apply color thresholds to locate trackers, and find contours. Offloading processing or downscaling frames is required to sustain 30FPS on edge micro-processors.",
+      "example": "import cv2\n\ndef get_target_center(frame):\n    hsv = cv2.cvtColor(frame, cv2.COLOR_BGR2HSV)\n    mask = cv2.inRange(hsv, (35, 50, 50), (85, 255, 255))\n    contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)\n    if contours:\n        c = max(contours, key=cv2.contourArea)\n        M = cv2.moments(c)\n        if M[\"m00\"] != 0:\n            return int(M[\"m10\"] / M[\"m00\"]), int(M[\"m01\"] / M[\"m00\"])\n    return None",
+      "task": "Explain why color-based thresholding is highly sensitive to outdoor ambient lighting changes, and suggest an alternative feature extraction approach (such as optical flow or edge templates).",
+      "resources": [
+        {
+          "url": "https://docs.opencv.org/",
+          "title": "OpenCV Documentation"
+        }
+      ]
+    },
+    {
+      "userId": "u_1783326374909",
+      "id": "m_datastructures",
+      "title": "Master Your Algorithms Gap",
+      "focus": "Algorithms",
+      "recommendedMinutes": 20,
+      "gapNode": "algorithms",
+      "type": "CONCEPT",
+      "objective": "Master the key concepts and applications of Algorithms.",
+      "why": "This concept forms a core building block of your learning target.",
+      "explanation": "Detailed concept analysis and physical constraints study is required.",
+      "example": "// Practical implementation standard guide",
+      "task": "Provide a brief summary of this topic and explain the main engineering trade-offs.",
+      "resources": []
+    }
+  ],
+  "journeys": [
+    {
+      "userId": "u_arjun",
+      "progressPct": 63,
+      "conceptsMastered": 3,
+      "inProgress": 4,
+      "gapsIdentified": 0,
+      "locked": 0,
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "COMPLETED",
+          "title": "Understand Flight Dynamics",
+          "minutes": 8
+        },
+        {
+          "id": "s2",
+          "phase": "CURRENT",
+          "title": "Sensor Fusion Fundamentals",
+          "minutes": 15
+        },
+        {
+          "id": "s3",
+          "phase": "UP NEXT",
+          "title": "Implement Kalman Filter",
+          "minutes": 20
+        },
+        {
+          "id": "s4",
+          "phase": "THEN",
+          "title": "Integrate & Test Your System",
+          "minutes": 15
+        },
+        {
+          "id": "s5",
+          "phase": "FINISH",
+          "title": "Autonomous Navigation Test",
+          "minutes": 10
+        }
+      ]
+    },
+    {
+      "userId": "u_1783324751840",
+      "progressPct": 0,
+      "conceptsMastered": 0,
+      "inProgress": 2,
+      "gapsIdentified": 1,
+      "locked": 1,
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "CURRENT",
+          "title": "Master Data Structures",
+          "minutes": 15
+        },
+        {
+          "id": "s2",
+          "phase": "UP NEXT",
+          "title": "Expand Prerequisite Gaps",
+          "minutes": 20
+        },
+        {
+          "id": "s3",
+          "phase": "THEN",
+          "title": "Integrate Core Concepts",
+          "minutes": 25
+        },
+        {
+          "id": "s4",
+          "phase": "FINISH",
+          "title": "Complete Goal Milestones",
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "userId": "u_1783325956594",
+      "progressPct": 69,
+      "conceptsMastered": 4,
+      "inProgress": 3,
+      "gapsIdentified": 0,
+      "locked": 0,
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "COMPLETED",
+          "title": "Master Electronics",
+          "minutes": 15
+        },
+        {
+          "id": "s2",
+          "phase": "CURRENT",
+          "title": "Expand Prerequisite Gaps",
+          "minutes": 20
+        },
+        {
+          "id": "s3",
+          "phase": "UP NEXT",
+          "title": "Integrate Core Concepts",
+          "minutes": 25
+        },
+        {
+          "id": "s4",
+          "phase": "FINISH",
+          "title": "Complete Goal Milestones",
+          "minutes": 30
+        }
+      ]
+    },
+    {
+      "userId": "u_1783326374909",
+      "progressPct": 20,
+      "conceptsMastered": 1,
+      "inProgress": 0,
+      "gapsIdentified": 2,
+      "locked": 1,
+      "steps": [
+        {
+          "id": "s1",
+          "phase": "COMPLETED",
+          "title": "Master Data Structures",
+          "minutes": 15
+        },
+        {
+          "id": "s2",
+          "phase": "CURRENT",
+          "title": "Expand Prerequisite Gaps",
+          "minutes": 20
+        },
+        {
+          "id": "s3",
+          "phase": "UP NEXT",
+          "title": "Integrate Core Concepts",
+          "minutes": 25
+        },
+        {
+          "id": "s4",
+          "phase": "FINISH",
+          "title": "Complete Goal Milestones",
+          "minutes": 30
+        }
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "mc_arjun_sensor",
+      "userId": "u_arjun",
+      "conceptId": "sensor_fusion",
+      "conceptLabel": "Sensor Fusion",
+      "description": "You currently assume sensor noise covariance R can be adjusted dynamically in flight based on output drift. In physical systems, R represents static sensor hardware noise characteristics and should remain constant. Drift must be resolved by adjusting process covariance Q or bias states.",
+      "status": "RESOLVED",
+      "detectedAt": "2026-07-01T12:00:00Z",
+      "resolvedAt": "2026-07-06T07:54:48.214Z"
+    },
+    {
+      "id": "mc_1783326422593",
+      "userId": "u_1783326374909",
+      "conceptId": "datastructures",
+      "conceptLabel": "Data Structures",
+      "description": "Prerequisite gap: Kalman gain R covariance tuning is unoptimized. Ensure to double check sensor specification sheets before choosing static variance coefficients.",
+      "status": "ACTIVE",
+      "detectedAt": "2026-07-06T08:27:02.593Z"
+    }
+  ],
+  "learningDNA": [
+    {
+      "id": "d1",
+      "text": "You learn best through hands-on experimentation.",
+      "userId": "u_arjun"
+    },
+    {
+      "id": "d2",
+      "text": "You tend to rush into advanced topics before prerequisites.",
+      "userId": "u_arjun"
+    },
+    {
+      "id": "d3",
+      "text": "You perform stronger in visual explanations.",
+      "userId": "u_arjun"
+    },
+    {
+      "id": "d4",
+      "text": "Concepts stick better with short, focused sessions.",
+      "userId": "u_arjun"
+    },
+    {
+      "id": "dna1",
+      "text": "You are calibrated for a 1-2 hours/week learning velocity.",
+      "userId": "u_1783324751840"
+    },
+    {
+      "id": "dna2",
+      "text": "Your starting profile matches the \"Some Exposure\" experience track.",
+      "userId": "u_1783324751840"
+    },
+    {
+      "id": "dna3",
+      "text": "You perform stronger with interactive simulation check points.",
+      "userId": "u_1783324751840"
+    },
+    {
+      "id": "dna4",
+      "text": "NEXUS will prioritize stabilizing prerequisite nodes first.",
+      "userId": "u_1783324751840"
+    },
+    {
+      "id": "dna1",
+      "text": "You are calibrated for a 5-8 hours/week learning velocity.",
+      "userId": "u_1783325956594"
+    },
+    {
+      "id": "dna2",
+      "text": "Your starting profile matches the \"Beginner\" experience track.",
+      "userId": "u_1783325956594"
+    },
+    {
+      "id": "dna3",
+      "text": "You perform stronger with interactive simulation check points.",
+      "userId": "u_1783325956594"
+    },
+    {
+      "id": "dna4",
+      "text": "NEXUS will prioritize stabilizing prerequisite nodes first.",
+      "userId": "u_1783325956594"
+    },
+    {
+      "id": "dna1",
+      "text": "You are calibrated for a 3-5 hours/week learning velocity.",
+      "userId": "u_1783326374909"
+    },
+    {
+      "id": "dna2",
+      "text": "Your starting profile matches the \"Complete Beginner\" experience track.",
+      "userId": "u_1783326374909"
+    },
+    {
+      "id": "dna3",
+      "text": "You perform stronger with interactive simulation check points.",
+      "userId": "u_1783326374909"
+    },
+    {
+      "id": "dna4",
+      "text": "NEXUS will prioritize stabilizing prerequisite nodes first.",
+      "userId": "u_1783326374909"
+    }
+  ],
+  "attempts": [
+    {
+      "userId": "u_arjun",
+      "conceptId": "sensor_fusion",
+      "answers": [
+        {
+          "questionId": "cp_q1",
+          "answer": "A",
+          "correct": true
+        },
+        {
+          "questionId": "cp_q2",
+          "answer": "B",
+          "correct": true
+        },
+        {
+          "questionId": "cp_q3",
+          "answer": "B",
+          "correct": true
+        }
+      ],
+      "score": 100,
+      "timestamp": "2026-07-06T07:54:48.198Z",
+      "createdAt": "2026-07-06T07:54:48.198Z"
+    },
+    {
+      "userId": "u_1783325956594",
+      "conceptId": "electronics",
+      "answers": [
+        {
+          "questionId": "q1",
+          "answer": "ESC",
+          "correct": true
+        },
+        {
+          "questionId": "q2",
+          "answer": "Confidence: 3/5",
+          "correct": true
+        },
+        {
+          "questionId": "q3",
+          "answer": "Decrease Proportional",
+          "correct": true
+        }
+      ],
+      "score": 100,
+      "timestamp": "2026-07-06T08:19:16.701Z",
+      "createdAt": "2026-07-06T08:19:16.702Z"
+    },
+    {
+      "userId": "u_1783325956594",
+      "conceptId": "sensor_fusion",
+      "answers": [
+        {
+          "questionId": "cp_q1",
+          "answer": "A",
+          "correct": true
+        },
+        {
+          "questionId": "cp_q2",
+          "answer": "B",
+          "correct": true
+        },
+        {
+          "questionId": "cp_q3",
+          "answer": "B",
+          "correct": true
+        }
+      ],
+      "score": 100,
+      "timestamp": "2026-07-06T08:19:16.770Z",
+      "createdAt": "2026-07-06T08:19:16.770Z"
+    },
+    {
+      "userId": "u_1783326374909",
+      "conceptId": "datastructures",
+      "answers": [
+        {
+          "questionId": "q1",
+          "answer": "O(1)",
+          "correct": false
+        },
+        {
+          "questionId": "q2",
+          "answer": "Confidence: 5/5",
+          "correct": true
+        },
+        {
+          "questionId": "q3",
+          "answer": "Create indexes on filter columns",
+          "correct": false
+        }
+      ],
+      "score": 33,
+      "timestamp": "2026-07-06T08:27:02.586Z",
+      "createdAt": "2026-07-06T08:27:02.588Z"
+    }
+  ]
+}

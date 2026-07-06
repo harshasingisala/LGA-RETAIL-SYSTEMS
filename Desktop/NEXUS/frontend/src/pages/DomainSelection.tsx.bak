@@ -1,0 +1,60 @@
+import React from 'react';
+import { useNavigate } from 'react-router-dom';
+import { buildDomainList, nexusStore } from '../lib/nexusStore';
+import GradientButton from '../components/GradientButton';
+
+export default function DomainSelection() {
+  const navigate = useNavigate();
+  const domains = buildDomainList();
+
+  const selectDomain = (key: string) => {
+    nexusStore.saveSelectedDomain(key as any);
+    nexusStore.saveGoalText(domains.find(d => d.key === key as any)?.title || 'Master a domain');
+    navigate('/calibration');
+  };
+
+  return (
+    <div className="min-h-screen bg-[#07080b] starfield flex flex-col overflow-hidden">
+      <div className="absolute inset-0 opacity-[0.03] bg-[linear-gradient(to_right,#e0a24e_1px,transparent_1px),linear-gradient(to_bottom,#e0a24e_1px,transparent_1px)] bg-[size:80px_80px]" />
+      <div className="absolute inset-x-0 top-0 h-72 bg-gradient-to-b from-amber-500/10 to-transparent pointer-events-none" />
+      <div className="relative z-10 max-w-7xl mx-auto px-6 py-12">
+        <div className="mb-10 flex flex-col items-start gap-4">
+          <p className="text-[10px] font-mono uppercase tracking-[0.4em] text-amber-200/40">What Do You Want to Master?</p>
+          <h1 className="font-serif text-5xl text-white leading-tight max-w-3xl">Choose a Knowledge Universe to begin your journey.</h1>
+          <p className="text-amber-200/60 max-w-2xl text-sm leading-relaxed">Select one of five premium learning paths designed to build your skill map with adaptive calibration and mission-driven progress.</p>
+        </div>
+
+        <div className="grid gap-6 lg:grid-cols-2">
+          {domains.map(domain => (
+            <div key={domain.key} className="panel p-6 border-amber-500/10 group hover:border-amber-500/30 transition-all duration-300">
+              <div className="flex items-start justify-between gap-3">
+                <div>
+                  <div className="text-amber-400 text-xs uppercase tracking-[0.35em] font-mono mb-2">{domain.title}</div>
+                  <h2 className="text-2xl font-serif text-white mb-3">{domain.description}</h2>
+                  <div className="grid gap-2 text-sm text-amber-200/70">
+                    <div>{domain.journeySize} • {domain.conceptCount} concepts</div>
+                    <div>Difficulty: {domain.difficulty}</div>
+                  </div>
+                </div>
+                <div className="rounded-3xl border border-amber-500/10 bg-[#0d0e12] px-4 py-3 text-xs font-mono uppercase text-amber-200/50">Path</div>
+              </div>
+
+              <button
+                onClick={() => selectDomain(domain.key)}
+                className="mt-6 w-full bg-gradient-to-r from-amber-500 to-amber-700 text-[#07080b] py-3 rounded-2xl font-semibold text-sm tracking-widest uppercase hover:brightness-110 transition-all"
+              >
+                Enter {domain.title}
+              </button>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-10 p-6 panel border-amber-500/10">
+          <div className="text-sm text-white font-semibold mb-2">Custom Goal</div>
+          <p className="text-amber-200/40 text-sm mb-4">If you already have a custom target, use it here. This is optional and won’t delay the five curated universes.</p>
+          <GradientButton onClick={() => navigate('/goal-entry')} className="w-full">Use Custom Goal</GradientButton>
+        </div>
+      </div>
+    </div>
+  );
+}
